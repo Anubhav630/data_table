@@ -1,0 +1,10 @@
+@"
+# Normalize text files to LF in the repo
+* text=auto
+
+# Common text files -> LF (prevents CRLF churn)
+*.{js,ts,tsx,jsx,css,scss,html,md,json,yml,yaml} text eol=lf
+
+# Never touch line endings inside node_modules (even if accidentally added)
+node_modules/** -text
+"@ 
